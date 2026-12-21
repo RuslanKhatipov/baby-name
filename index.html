@@ -1,7 +1,46 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Имя для дочки</title>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Имя для дочки</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fcfaf7;color:#372944;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1020px;margin:auto;padding:0 24px 80px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #e6dfe7;border-radius:13px;padding:12px 16px;cursor:pointer}button{font-weight:550;font-size:14px;transition:.15s}button:hover{border-color:#957cb1;transform:translateY(-1px)}button:active{transform:scale(.97)}.dark,.on{background:#533d73;color:white;border-color:#533d73}header,.row,nav,.tools,.line,.score{display:flex;align-items:center;gap:10px}header,.row,.line{justify-content:space-between}header{height:80px}b.brand{font: bold 23px Georgia}.brand span{color:#9766ad;font-size:26px}header button{padding:10px 13px;border-radius:30px}header .row{gap:7px}.hero{background:#ebe4f7;position:relative;overflow:hidden;padding:32px 38px;border-radius:26px}.hero svg{position:absolute;height:100%;right:0;top:0}.hero div{position:relative;width:49%}h1,h2,h3{font:normal 46px/1.1 Georgia;margin:0 0 14px;letter-spacing:-1.6px}h2{font-size:30px;letter-spacing:-.7px}h3{font-size:22px;letter-spacing:0}p{line-height:1.5;margin:8px 0 14px;color:#62566d}small,.muted{color:#756881;font-size:14px}.track{height:7px;background:#d9ceeb;border-radius:10px;margin-top:10px}.track div{height:100%;border-radius:8px;background:#78549d}nav{gap:28px;border-bottom:1px solid #e5dfe6;margin:19px 0 25px}nav button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:15px 0;color:#786e81;font-size:16px}nav .current{color:#573977;border-color:#795099}.tools{margin:18px 0;flex-wrap:wrap}.tools input{flex:1;min-width:120px;width:100%}.tools select{max-width:47%;font-size:14px}.panel{background:white;border:1px solid #e8e1e9;border-radius:20px;overflow:hidden}.line{padding:14px 23px;border-bottom:1px solid #eee9ef}.line:last-child{border:0}.title{font-size:13px;font-weight:600;color:#756380;background:#f6f2f8}.name{font:22px Georgia;overflow-wrap:anywhere;flex:1;min-width:0}.name small{display:block;font:14px Arial;margin-top:4px}.score{gap:6px}.score button{padding:0;width:46px;height:40px;font-size:16px;background:#faf8fb}.score .v0{background:#656171}.score .v1{background:#91641c}.score .v2{background:#39765e}.score .v3{background:#a73f65}.score .picked{color:white;border-color:transparent}.note{font-size:14px;line-height:1.65}.pad{padding:25px}.center{text-align:center}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.pair button{font:24px Georgia;overflow-wrap:anywhere;padding:24px 8px}dialog{border:none;border-radius:22px;padding:26px;width:min(410px,94%);color:inherit}dialog::backdrop{background:#2c193c70}dialog input,dialog button{width:100%;margin-top:10px}#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#372944;color:white;border-radius:20px;padding:12px 20px;z-index:5;width:max-content;max-width:92%}#msg:empty{display:none}.check{width:21px;height:21px;accent-color:#67478b}.ghost{border:none;background:none;color:#71548e;padding:6px}.win{background:#f0eafa}.pill{background:#f2ecf7;padding:6px 10px;border-radius:12px;font-size:14px}
 @media(max-width:760px){main{padding:0 13px 65px}header{height:67px}b.brand{font-size:18px}.brand span{font-size:19px}header button{font-size:13px;padding:9px}.hero{padding:24px 18px}.hero div{width:61%}.hero svg{height:auto;width:54%;right:-6%;bottom:0;top:auto}h1{font-size:31px;letter-spacing:-1px}.hero p{font-size:14px}.hero small{font-size:12px}nav{gap:0;justify-content:space-between;margin:9px 0 20px}nav button{font-size:14px}h2{font-size:25px}.line{padding:13px 10px;gap:5px}.score{gap:4px}.score button{width:38px;height:41px}.name{font-size:19px}.tools{gap:6px}.tools input{flex-basis:100%}.tools select{flex:1;max-width:51%;padding:11px 6px}.pad{padding:17px}.note{font-size:13px}.row button{padding:10px}.name small{font-size:13px}}
+button,select{touch-action:manipulation}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ main{padding:0 14px calc(38px + env(safe-area-inset-bottom))}
+ header{height:64px}header .row{gap:5px}header .row button{min-height:44px;padding:8px 11px}
+ button:hover{transform:none}
+ .hero{border-radius:20px;padding:18px 16px}
+ .hero>div{width:63%}.hero svg{width:49%;right:-5%}
+ h1{font-size:clamp(23px,6.65vw,34px);letter-spacing:-.7px;margin-bottom:8px}
+ .hero p{margin:0 0 10px;line-height:1.35}.hero small{display:block;font-size:12px}
+ #state{font-size:12px;color:#586554}
+ nav{position:sticky;top:0;background:#fcfaf7;z-index:3;gap:0;margin:3px 0 16px;display:grid;grid-template-columns:repeat(4,1fr)}
+ nav button{min-height:48px;padding:10px 0;font-size:clamp(12px,3.55vw,16px);font-weight:600;letter-spacing:-.25px}
+ .tools{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin:12px 0 10px;gap:8px}
+ .tools input{grid-column:1/-1;min-width:0}
+ .tools select,.tools input{min-height:44px;font-size:16px;max-width:100%;width:100%;padding:9px 10px;text-overflow:ellipsis}
+ #view button{min-height:44px}#view>.row{gap:4px}
+ .line{padding:12px 10px;gap:6px;overflow-wrap:anywhere}
+ .title{padding-block:10px}
+ .score{gap:5px}.score button{width:clamp(44px,11.5vw,55px);height:46px;border-radius:12px}
+ .name{font-size:21px;line-height:1.05}.name small{font-size:13px;line-height:1.2}
+ .note{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin:12px 0;font-size:14px}
+ .note span{display:block}
+ .pair button{font-size:21px;min-width:0}
+ .panel .line:not(#rows .line){flex-wrap:wrap}
+ .line>*{min-width:0}.check{flex-shrink:0;width:24px;height:24px}
+ dialog{max-height:88dvh;overflow:auto;padding:21px}dialog input{font-size:16px}
+ #msg{bottom:calc(16px + env(safe-area-inset-bottom));pointer-events:none}
+}
+@media(max-width:369px){
+ main{padding-inline:10px}.brand{font-size:0!important}.brand span{font-size:28px}
+ nav{grid-template-columns:auto auto auto auto;gap:5px}
+ .hero>div{width:69%}.hero svg{width:42%}
+ #rows .line:not(.title){display:grid;grid-template-columns:100%;gap:10px;padding:12px}
+ .name small{display:inline-block;margin-left:7px}.name small:last-child{float:right}
+ .score{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.score button{width:100%}
+ #rows .title span+span{display:none}
+ .tools select{padding-inline:5px}.row h2{font-size:22px}
+}
 </style><main><header><b class="brand"><span>♡</span> Наш выбор</b><div class="row"><button id="who" onclick="profile()"></button><button onclick="share()">↗ Поделиться</button></div></header>
 <section class="hero"><svg viewBox="0 0 410 215" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <circle cx="288" cy="68" r="48" fill="#ffda91"/><circle cx="269" cy="51" r="43" fill="#ebe4f7"/>
@@ -60,7 +99,7 @@ function render(){
  summary()
  if(tab===3)return tournament()
  if(tab===2)return matches()
- $('view').innerHTML='<div class="row"><h2 style="margin:0">'+(tab?'Мой список':'Все имена')+'</h2><button class="dark" onclick="add()">＋ Добавить имя</button></div><div class="tools"><input type="search" placeholder="Поиск по имени" oninput="q=this.value;rows()"><select aria-label="Фильтр" onchange="filter=this.value;rows()"><option value="all">Все категории</option>'+(tab?'':'<option value="partner">Выбор · '+people[other()]+'</option><option value="new">Без оценки</option>')+'<option value="0">Татарские и башкирские</option><option value="1">Восточные</option><option value="2">Международные</option><option value="3">Другие традиции</option><option value="4">Добавленные</option></select><select aria-label="Порядок" onchange="sort=this.value;rows()"><option value="list">По порядку</option><option value="abc">По алфавиту</option><option value="top">По оценке</option></select></div><div id="ready"></div><p class="note">0 — нет　 1 — подумаю　 2 — нравится　 3 — фаворит</p><div id="rows" class="panel"></div>'
+ $('view').innerHTML='<div class="row"><h2 style="margin:0">'+(tab?'Мой список':'Все имена')+'</h2><button class="dark" onclick="add()">＋ Добавить имя</button></div><div class="tools"><input type="search" placeholder="Поиск по имени" oninput="q=this.value;rows()"><select aria-label="Фильтр" onchange="filter=this.value;rows()"><option value="all">Все категории</option>'+(tab?'':'<option value="partner">Выбор · '+people[other()]+'</option><option value="new">Без оценки</option>')+'<option value="0">Татарские и башкирские</option><option value="1">Восточные</option><option value="2">Международные</option><option value="3">Другие традиции</option><option value="4">Добавленные</option></select><select aria-label="Порядок" onchange="sort=this.value;rows()"><option value="list">По порядку</option><option value="abc">По алфавиту</option><option value="top">По оценке</option></select></div><div id="ready"></div><p class="note"><span>0 — нет</span> <span>1 — подумаю</span> <span>2 — нравится</span> <span>3 — фаворит</span></p><div id="rows" class="panel"></div>'
  rows()
 }
 function rows(){
@@ -72,8 +111,8 @@ function rows(){
 }
 function rate(i,v){if(s.game||s.done[me])return toast(s.game?'Сначала завершите или сбросьте турнир':'Откройте «Изменить оценки»');sync(d=>{let a=d.v[me];if(a[i]===v)delete a[i];else a[i]=v})}
 function finish(b){if(b&&!ids().some(i=>liked(i,me)))return toast('Добавьте хотя бы одно имя в свой список');sync(d=>d.done[me]=b)}
-function add(){if(s.game)return toast('Во время турнира список зафиксирован');dialog('<h2>Своё имя</h2><form onsubmit="saveName(event)"><input id="custom" required maxlength="35" placeholder="Имя" autofocus><input id="latin" maxlength="35" placeholder="Латиница, если хотите"><p>Имя получит ваши 3 балла. Оба списка снова откроются для оценок.</p><button class="dark">Добавить</button></form>')}
-function saveName(e){e.preventDefault();let a=$('custom').value.trim(),b=$('latin').value.trim();if(!a||s.n.some(x=>x[0].toLowerCase()===a.toLowerCase()))return alert('Введите новое имя');closeD();go(1);sync(d=>{d.v[me][d.n.length]=3;d.n.push([a,b]);d.done=[false,false]})}
+function add(){if(s.game)return toast('Во время турнира список зафиксирован');dialog('<h2>Своё имя</h2><form onsubmit="saveName(event)"><input id="custom" required maxlength="35" placeholder="Имя" autofocus><input id="latin" maxlength="35" placeholder="Латиница, если хотите"><p>Имя появится в общем списке без оценки. Оба списка снова откроются для оценок.</p><button class="dark">Добавить</button></form>')}
+function saveName(e){e.preventDefault();let a=$('custom').value.trim(),b=$('latin').value.trim();if(!a||s.n.some(x=>x[0].toLowerCase()===a.toLowerCase()))return alert('Введите новое имя');closeD();go(0);q=a;document.querySelector('.tools input').value=a;sync(d=>{d.n.push([a,b]);d.done=[false,false]})}
 function matches(){
  let v=$('view')
  if(common().length<2){v.innerHTML='<div class="panel pad"><h2>Сначала выберите имена</h2>'+people.map((p,i)=>'<div class="line">'+p+'<span>'+(s.done[i]?'Готово ✓':'Выбирает')+'</span></div>').join('')+'<p>Для турнира поставьте 2 или 3 хотя бы двум одинаковым именам. Все оценки видны в таблице.</p><button onclick="go(1)">Мой список →</button></div>';return}
