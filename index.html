@@ -1,0 +1,121 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Имя для дочки</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fcfaf7;color:#372944;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1020px;margin:auto;padding:0 24px 80px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #e6dfe7;border-radius:13px;padding:12px 16px;cursor:pointer}button{font-weight:550;font-size:14px;transition:.15s}button:hover{border-color:#957cb1;transform:translateY(-1px)}button:active{transform:scale(.97)}.dark,.on{background:#533d73;color:white;border-color:#533d73}header,.row,nav,.tools,.line,.score{display:flex;align-items:center;gap:10px}header,.row,.line{justify-content:space-between}header{height:80px}b.brand{font: bold 23px Georgia}.brand span{color:#9766ad;font-size:26px}header button{padding:10px 13px;border-radius:30px}header .row{gap:7px}.hero{background:#ebe4f7;position:relative;overflow:hidden;padding:32px 38px;border-radius:26px}.hero svg{position:absolute;height:100%;right:0;top:0}.hero div{position:relative;width:49%}h1,h2,h3{font:normal 46px/1.1 Georgia;margin:0 0 14px;letter-spacing:-1.6px}h2{font-size:30px;letter-spacing:-.7px}h3{font-size:22px;letter-spacing:0}p{line-height:1.5;margin:8px 0 14px;color:#62566d}small,.muted{color:#756881;font-size:14px}.track{height:7px;background:#d9ceeb;border-radius:10px;margin-top:10px}.track div{height:100%;border-radius:8px;background:#78549d}nav{gap:28px;border-bottom:1px solid #e5dfe6;margin:19px 0 25px}nav button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:15px 0;color:#786e81;font-size:16px}nav .current{color:#573977;border-color:#795099}.tools{margin:18px 0;flex-wrap:wrap}.tools input{flex:1;min-width:120px;width:100%}.tools select{max-width:47%;font-size:14px}.panel{background:white;border:1px solid #e8e1e9;border-radius:20px;overflow:hidden}.line{padding:14px 23px;border-bottom:1px solid #eee9ef}.line:last-child{border:0}.title{font-size:13px;font-weight:600;color:#756380;background:#f6f2f8}.name{font:22px Georgia;overflow-wrap:anywhere;flex:1;min-width:0}.name small{display:block;font:14px Arial;margin-top:4px}.score{gap:6px}.score button{padding:0;width:46px;height:40px;font-size:16px;background:#faf8fb}.score .v0{background:#656171}.score .v1{background:#91641c}.score .v2{background:#39765e}.score .v3{background:#a73f65}.score .picked{color:white;border-color:transparent}.note{font-size:14px;line-height:1.65}.pad{padding:25px}.center{text-align:center}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.pair button{font:24px Georgia;overflow-wrap:anywhere;padding:24px 8px}dialog{border:none;border-radius:22px;padding:26px;width:min(410px,94%);color:inherit}dialog::backdrop{background:#2c193c70}dialog input,dialog button{width:100%;margin-top:10px}#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#372944;color:white;border-radius:20px;padding:12px 20px;z-index:5;width:max-content;max-width:92%}#msg:empty{display:none}.check{width:21px;height:21px;accent-color:#67478b}.ghost{border:none;background:none;color:#71548e;padding:6px}.win{background:#f0eafa}.pill{background:#f2ecf7;padding:6px 10px;border-radius:12px;font-size:14px}
+@media(max-width:760px){main{padding:0 13px 65px}header{height:67px}b.brand{font-size:18px}.brand span{font-size:19px}header button{font-size:13px;padding:9px}.hero{padding:24px 18px}.hero div{width:61%}.hero svg{height:auto;width:54%;right:-6%;bottom:0;top:auto}h1{font-size:31px;letter-spacing:-1px}.hero p{font-size:14px}.hero small{font-size:12px}nav{gap:0;justify-content:space-between;margin:9px 0 20px}nav button{font-size:14px}h2{font-size:25px}.line{padding:13px 10px;gap:5px}.score{gap:4px}.score button{width:38px;height:41px}.name{font-size:19px}.tools{gap:6px}.tools input{flex-basis:100%}.tools select{flex:1;max-width:51%;padding:11px 6px}.pad{padding:17px}.note{font-size:13px}.row button{padding:10px}.name small{font-size:13px}}
+</style><main><header><b class="brand"><span>♡</span> Наш выбор</b><div class="row"><button id="who" onclick="profile()"></button><button onclick="share()">↗ Поделиться</button></div></header>
+<section class="hero"><svg viewBox="0 0 410 215" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="288" cy="68" r="48" fill="#ffda91"/><circle cx="269" cy="51" r="43" fill="#ebe4f7"/>
+<path fill="#daceee" d="M0 215 Q95 120 230 166T420 111V230Z"/><path fill="#c6b5e3" d="M36 224 Q283 201 410 130V230Z"/>
+<g fill="#966bb8"><path id="star" d="M87 36q1 14 11 15-10 1-11 15-2-14-12-15 10-1 12-15"/><use href="#star" x="278" y="46"/><use href="#star" x="118" y="-19"/><use href="#star" x="-35" y="76" fill="#e2a04b"/><use href="#star" x="249" y="116" fill="#fff"/></g>
+<g stroke="#594363" stroke-width="3" stroke-linecap="round"><path fill="#72597d" d="M152 159l-3 32q6 8 13 0l6-31m58 0 3 28q8 6 13-1l-1-32"/><path fill="#fffaf0" d="M127 127C97 118 106 86 130 90Q122 65 153 68Q162 39 190 58Q218 40 232 69Q268 63 266 102Q296 122 267 144Q269 171 237 168Q218 189 195 173Q168 192 155 171Q111 177 127 127Z"/><path fill="#f3c1b6" d="M155 96q-58-22-44 5 7 15 44-5m78 0q59-22 44 5-7 15-44-5"/><ellipse cx="194" cy="112" rx="45" ry="40" fill="#ffe1ce"/><path fill="#fffaf0" d="M149 93Q137 63 168 66Q175 47 197 61Q227 49 230 73Q254 88 230 98Q213 107 204 91Q189 109 173 92Q159 104 149 93Z"/><path fill="none" d="M163 114q6 10 13 0m36 0q6 10 13 0m-37 12 6 4 6-4m-6 4q-3 9-9 5m9-5q3 9 9 5"/></g><g fill="#f7abac"><ellipse cx="167" cy="128" rx="8" ry="5"/><ellipse cx="221" cy="128" rx="8" ry="5"/></g></svg>
+<div><h1>Имя для дочки</h1><p id="intro"></p><small id="progress"></small><div class="track"><div id="bar"></div></div></div></section>
+<div id="state" class="muted" style="margin-top:12px">Подключение…</div><nav id="tabs"></nav><section id="view">Загружаем имена…</section></main><dialog id="modal"></dialog><div role="status" id="msg"></div>
+<script>
+const initial=[["Алсу","Alsu"],["Алия","Aliya"],["Айсылу","Aisylu"],["Лейсан","Laysan"],["Азалия","Azalia"],["Диляра","Dilyara"],["Динара","Dinara"],["Аделя","Adelya"],["Рахиля","Rahilya"],["Ралина","Ralina"],["Альмира","Almira"],["Наиля","Nailya"],["Айгуль","Aigul"],["Сафина","Safina"],["Лилия","Lilia"],["Лейла","Leila"],["Амина","Amina"],["Амира","Amira"],["Самира","Samira"],["Сафия","Safiya"],["Малика","Malika"],["Ясмина","Yasmina"],["Ясмин","Yasmin"],["Зара","Zara"],["Зарина","Zarina"],["Асия","Asiya"],["Айла","Ayla"],["Айлин","Aylin"],["Сальма","Salma"],["Рания","Rania"],["Алина","Alina"],["Элина","Elina"],["Лиана","Liana"],["Аделина","Adelina"],["Аделия","Adelia"],["Адель","Adele"],["Сабина","Sabina"],["Карина","Karina"],["Диана","Diana"],["Эмилия","Emilia"],["Амелия","Amelia"],["Ариана","Ariana"],["Эльвира","Elvira"],["Альбина","Albina"],["Мелисса","Melissa"],["Рахиль","Rakhil"],["Рашель","Rachelle"],["Сара","Sara"],["Лея","Lea"],["Мариам","Mariam"],["Наоми","Naomi"],["Далия","Dalia"],["Элиана","Eliana"],["Мира","Mira"],["Лина","Lina"],["Яра","Yara"],["Майя","Maya"],["Сорая","Soraya"],["Луна","Luna"],["Селина","Selina"]]
+const $=id=>document.getElementById(id),people=['Руслан','Камила'],other=()=>1-me
+let params=new URLSearchParams(location.hash.slice(1)),room=params.get('r')||'',base=params.get('db')||''
+const valid=/^[a-f0-9-]{36}$/.test(room)&&/^[a-z0-9-]+(?:[.][a-z0-9-]+)?[.](firebaseio[.]com|firebasedatabase[.]app)$/.test(base)
+const endpoint='https://'+base+'/rooms/'+room+'.json'
+let localStorageSafe={}
+try{localStorageSafe=window.localStorage}catch{}
+let me=Number(params.get("p")??localStorageSafe[room]??0)===1?1:0,s,rev=-1,tab=0,filter='all',q='',sort='list',busy=false,timer,chosen=null
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function toast(t){$('msg').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',3500)}
+function dialog(t){$('modal').innerHTML=t+'<button class="ghost" onclick="closeD()">Закрыть</button>';$('modal').showModal()}
+function closeD(){$('modal').close()}
+function profile(){dialog('<h2>Кто выбирает?</h2><p>Оценки видны обоим. Выберите, от чьего имени голосовать.</p>'+people.map((p,i)=>'<button onclick="switchTo('+i+')" class="'+(me===i?'on':'')+'">'+p+'</button>').join(''))}
+function switchTo(i){localStorageSafe[room]=me=i;history.replaceState(null,'','#r='+room+'&db='+base+'&p='+me);closeD();go(tab===3?3:0)}
+function share(){let url=location.href.split("&p=")[0]+'&p='+other();dialog('<h2>Выбираем вместе</h2><p>Профиль по ссылке — '+people[other()]+'. Отправьте её лично. По ней можно менять оба списка и турнир.</p><input readonly id="link" value="'+esc(url)+'" onclick="this.select()"><button class="dark" onclick="copyLink()">Скопировать ссылку</button>'+(navigator.share?'<button onclick="navigator.share({url:link.value}).catch(()=>{})">Отправить…</button>':''))}
+async function copyLink(){try{await navigator.clipboard.writeText($('link').value);closeD();toast('Ссылка скопирована')}catch{$('link').select()}}
+async function sync(change){
+ if(!valid)return;if(busy){if(change)toast('Идёт сохранение, повторите выбор');return}
+ busy=true
+ try{
+ let get=async()=>{let response=await fetch(endpoint,{cache:'no-store',signal:AbortSignal.timeout(9000)});if(!response.ok)throw Error();return await response.json()||{rev:0,data:'null'}}
+ let r
+ if(change){
+ let data=structuredClone(s);change(data)
+ let outgoing={rev:rev+1,data:JSON.stringify(data)}
+ let response=await fetch(endpoint,{method:'PUT',body:JSON.stringify(outgoing),signal:AbortSignal.timeout(9000)})
+ if(!response.ok){r=await get();if(r.rev===rev)throw Error();toast('Список обновился. Повторите выбор')}else r=outgoing
+ }else r=await get()
+ $('state').textContent='● На связи'
+ if(r.rev!==rev){let old=s;rev=r.rev;s=JSON.parse(r.data)||{n:initial,v:[{},{}],done:[false,false],game:null}
+ if(!old||s.n.length!==old.n.length||String(old.done)!==String(s.done))chosen=null
+ if(tab<=1&&old&&$('rows')){summary();rows()}else render()}
+ }catch{$('state').textContent='Нет связи';if(!s)$('view').innerHTML='Не удалось загрузить список. <button onclick="sync()">Повторить</button>';else toast(change?'Проверьте связь и сохранённую оценку':'Нет связи. Пробуем снова');}
+ finally{busy=false}
+}
+function go(i){tab=i;filter='all';sort='list';q='';if(s)render()}
+const ids=()=>s.n.map((_,i)=>i),both=()=>s.done.every(Boolean),liked=(i,p)=>s.v[p][i]>=2,total=i=>(s.v[0][i]||0)+(s.v[1][i]||0),common=()=>ids().filter(i=>liked(i,0)&&liked(i,1)).sort((a,b)=>total(b)-total(a)),label=i=>'<span class="name">'+esc(s.n[i][0])+'<small>'+esc(s.n[i][1]||'')+'</small></span>'
+function summary(){
+ $('who').textContent=people[me]+' ▾'
+ let count=Object.keys(s.v[me]).length
+ $('intro').textContent=['Ставьте 2 или 3, чтобы добавить имя в свой список.','Здесь собираются ваши фавориты.','Сравните имена, которые нравятся вам обоим.','Выбирайте по одному имени из каждой пары.'][tab]
+ $('progress').textContent='Оценено '+count+' из '+s.n.length+' · В списке '+ids().filter(i=>liked(i,me)).length
+ $('bar').style.width=count/s.n.length*100+'%'
+ $('tabs').innerHTML=['Имена','Мой список','Совпадения','Турнир'].map((t,i)=>'<button class="'+(i===tab?'current':'')+'" onclick="go('+i+')">'+t+'</button>').join('')
+}
+function render(){
+ summary()
+ if(tab===3)return tournament()
+ if(tab===2)return matches()
+ $('view').innerHTML='<div class="row"><h2 style="margin:0">'+(tab?'Мой список':'Все имена')+'</h2><button class="dark" onclick="add()">＋ Добавить имя</button></div><div class="tools"><input type="search" placeholder="Поиск по имени" oninput="q=this.value;rows()"><select aria-label="Фильтр" onchange="filter=this.value;rows()"><option value="all">Все категории</option>'+(tab?'':'<option value="partner">Выбор · '+people[other()]+'</option><option value="new">Без оценки</option>')+'<option value="0">Татарские и башкирские</option><option value="1">Восточные</option><option value="2">Международные</option><option value="3">Другие традиции</option><option value="4">Добавленные</option></select><select aria-label="Порядок" onchange="sort=this.value;rows()"><option value="list">По порядку</option><option value="abc">По алфавиту</option><option value="top">По оценке</option></select></div><div id="ready"></div><p class="note">0 — нет　 1 — подумаю　 2 — нравится　 3 — фаворит</p><div id="rows" class="panel"></div>'
+ rows()
+}
+function rows(){
+ let list=ids().filter(i=>(!tab||liked(i,me))&&s.n[i].join(' ').toLowerCase().includes(q.trim().toLowerCase())&&(filter==='all'||(filter==='partner'&&liked(i,other()))||(filter==='new'?s.v[me][i]==null:Math.min(4,Math.floor(i/15))==filter)))
+ if(sort==='abc')list.sort((a,b)=>s.n[a][0].localeCompare(s.n[b][0],'ru'))
+ if(sort==='top')list.sort((a,b)=>(s.v[me][b]??-1)-(s.v[me][a]??-1))
+ $('ready').innerHTML=s.game?'<small>Турнир идёт по зафиксированному списку.</small>':s.done[me]?'<button onclick="finish(false)">Изменить оценки</button> <button onclick="go(2)">Совпадения →</button>':tab?'<button onclick="finish(true)" class="dark">Завершить выбор</button>':''
+ $('rows').innerHTML='<div class="line title"><span>Имя · '+list.length+'</span><span>Моя оценка</span></div>'+list.map(i=>'<div class="line">'+label(i).replace('</small>','</small><small>'+people[other()]+' · '+(s.v[other()][i]??'—')+'</small>')+'<div class="score">'+[0,1,2,3].map(v=>'<button aria-label="'+esc(s.n[i][0])+' '+v+'" aria-pressed="'+(s.v[me][i]===v)+'" class="'+(s.v[me][i]===v?'picked v'+v:'')+'" onclick="rate('+i+','+v+')">'+v+'</button>').join('')+'</div></div>').join('')+(list.length?'':'<div class="pad">Пока пусто. Проверьте фильтры или поставьте имени 2 или 3.</div>')
+}
+function rate(i,v){if(s.game||s.done[me])return toast(s.game?'Сначала завершите или сбросьте турнир':'Откройте «Изменить оценки»');sync(d=>{let a=d.v[me];if(a[i]===v)delete a[i];else a[i]=v})}
+function finish(b){if(b&&!ids().some(i=>liked(i,me)))return toast('Добавьте хотя бы одно имя в свой список');sync(d=>d.done[me]=b)}
+function add(){if(s.game)return toast('Во время турнира список зафиксирован');dialog('<h2>Своё имя</h2><form onsubmit="saveName(event)"><input id="custom" required maxlength="35" placeholder="Имя" autofocus><input id="latin" maxlength="35" placeholder="Латиница, если хотите"><p>Имя получит ваши 3 балла. Оба списка снова откроются для оценок.</p><button class="dark">Добавить</button></form>')}
+function saveName(e){e.preventDefault();let a=$('custom').value.trim(),b=$('latin').value.trim();if(!a||s.n.some(x=>x[0].toLowerCase()===a.toLowerCase()))return alert('Введите новое имя');closeD();go(1);sync(d=>{d.v[me][d.n.length]=3;d.n.push([a,b]);d.done=[false,false]})}
+function matches(){
+ let v=$('view')
+ if(common().length<2){v.innerHTML='<div class="panel pad"><h2>Сначала выберите имена</h2>'+people.map((p,i)=>'<div class="line">'+p+'<span>'+(s.done[i]?'Готово ✓':'Выбирает')+'</span></div>').join('')+'<p>Для турнира поставьте 2 или 3 хотя бы двум одинаковым именам. Все оценки видны в таблице.</p><button onclick="go(1)">Мой список →</button></div>';return}
+ let l=common();chosen??=new Set(l.slice(0,8))
+ v.innerHTML='<h2>Совпадения · '+l.length+'</h2><p>'+(l.length<2?'Для турнира нужно хотя бы два совпадения. Вернитесь в свой список и пересмотрите оценки.':'Отметьте от 2 до 16 имён. Первыми идут имена с наибольшей суммой баллов.')+'</p><div class="panel"><div class="line title">Имя <span>Руслан　 Камила</span></div>'+l.map(i=>'<label class="line"><input class="check" type="checkbox" '+(chosen.has(i)?'checked':'')+' onchange="this.checked?chosen.add('+i+'):chosen.delete('+i+');matches()">'+label(i)+'<span>'+s.v[0][i]+'　　　 '+s.v[1][i]+'　</span></label>').join('')+'</div><p></p>'+(s.game?'<button onclick="go(3)">К турниру →</button>':'<button class="dark" onclick="start()">Начать турнир · '+chosen.size+'</button> <button onclick="go(1)">Мой список</button>')
+}
+function start(){
+ let a=common().filter(i=>chosen.has(i))
+ if(a.length<2||a.length>16)return toast('Выберите от 2 до 16 имён')
+ let order=[1,2];while(order.length<a.length){let k=order.length*2+1;order=order.flatMap(x=>[x,k-x])}
+ tab=3;sync(d=>d.game={round:order.map(x=>a[x-1]??null),next:[],history:[],votes:[null,null],n:1})
+}
+function advance(g,w){
+ g.next.push(w);g.round.splice(0,2);g.votes=[null,null]
+ if(!g.round.length){g.round=g.next;g.next=[];g.n++}
+}
+function normalize(g){while(g.round.length>1&&g.round.slice(0,2).includes(null))advance(g,g.round[0]??g.round[1])}
+function vote(i,joint=false){sync(d=>{
+ let g=d.game;normalize(g)
+ if(!joint)g.votes[me]=i
+ if(joint||g.votes[0]===g.votes[1]){g.history.push([g.n,...g.round.slice(0,2),i]);advance(g,i);normalize(g)}
+})}
+function resetGame(){if(confirm('Сбросить турнир для обоих? Оценки останутся.'))sync(d=>d.game=null)}
+function tournament(){
+ let v=$('view')
+ if(!s.game){v.innerHTML='<div class="panel pad"><h2>Турнир имён</h2><p>Соберите от 2 до 16 общих фаворитов. В каждой паре вы голосуете отдельно. При равном счёте победителя выбираете вместе.</p><button class="dark" onclick="go(2)">К совпадениям →</button></div>';return}
+ let g=structuredClone(s.game);normalize(g)
+ let [a,b]=g.round,tie=g.votes.every(x=>x!=null),size=g.round.length+g.next.length*2
+ let out='<div class="panel pad center win">'+(b==null?'<h3>✧ Победитель турнира ✧</h3><h1>'+esc(s.n[a][0])+'</h1><p>'+esc(s.n[a][1])+'</p>':'<h2>'+(size===2?'Финал':size===4?'Полуфинал':size===8?'Четвертьфинал':'Первый раунд')+'</h2><p>'+(tie?'Голоса разделились. Обсудите и выберите вместе.':g.votes[me]!=null?'Ваш голос принят. Ждём второй выбор.':'Какое имя проходит дальше?')+'</p><div class="pair">'+[a,b].map(i=>'<button class="'+(g.votes[me]===i&&!tie?'on':'')+'" onclick="'+(tie?'joint':'vote')+'('+i+')">'+esc(s.n[i][0])+'</button>').join('')+'</div>')+'</div>'
+ out+='<p></p><h2>Турнирная сетка</h2><div class="panel">'
+ for(let [n,x,y,w] of g.history)out+='<div class="line"><small>Раунд '+n+'</small><span>'+esc(s.n[x][0])+' · '+esc(s.n[y][0])+'</span><b>→ '+esc(s.n[w][0])+'</b></div>'
+ for(let k=0;k<g.round.length-1;k+=2)out+='<div class="line"><small>Раунд '+g.n+'</small>'+g.round.slice(k,k+2).map(i=>i==null?'без пары':esc(s.n[i][0])).join('　·　')+'</div>'
+ v.innerHTML=out+'</div><p></p><button onclick="resetGame()">Сбросить турнир</button>'
+}
+function joint(i){if(confirm('Оба согласны выбрать имя «'+s.n[i][0]+'»?'))vote(i,true)}
+if(valid){
+ localStorageSafe[room]=me
+ history.replaceState(null,'','#r='+room+'&db='+base+'&p='+me)
+ sync();setInterval(()=>{if(!document.hidden)sync()},3000)
+}else{
+ $('state').textContent='Нужна ссылка на вашу комнату'
+ $('view').textContent='Откройте полную ссылку, которую вам отправили. Повторно входить или регистрироваться не нужно.'
+ $('who').hidden=true;document.querySelector('header .row').hidden=true
+}
+</script></html>
